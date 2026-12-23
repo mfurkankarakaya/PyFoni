@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="tr" data-tema="acik">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PyFoni</title>
+<meta name="description" content="PyFoni: Python'u ritimle ve somut analojilerle keşfet. Çevrimdışı çalışan etkileşimli Python 3 öğrenme sitesi.">
+<meta name="theme-color" content="#FBF6EA">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231F4B5F'/%3E%3Cpath d='M9 10Q4 20 9 30M31 10Q36 20 31 30' fill='none' stroke='%23F0B54A' stroke-width='3' stroke-linecap='round'/%3E%3Cpath d='M12 23c2.5-9 5.5-9 8 0s5.5 6 7-4' fill='none' stroke='%2383D0AE' stroke-width='3.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script>
+try{var a=JSON.parse(localStorage.getItem('pyfoni:v1')||'{}');if(a.tema)document.documentElement.setAttribute('data-tema',a.tema)}catch(e){}
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="atla" href="#icerik">İçeriğe geç</a>
+<header class="ust">
+  <button type="button" class="ikon-dg menu-dg" id="menuDg" aria-label="Bölüm menüsünü aç" aria-expanded="false" aria-controls="menu"></button>
+  <a class="marka" href="#/" aria-label="PyFoni ana sayfa">
+    <svg viewBox="0 0 48 40" width="42" height="35" aria-hidden="true"><path class="lg-p" d="M9 5Q1 20 9 35M39 5Q47 20 39 35"/><path class="lg-y" d="M12 24c3-12 7-12 10 0s7 9 9-3.5"/><circle class="lg-b" cx="31.8" cy="17" r="3.4"/><circle class="lg-g" cx="32.7" cy="16.2" r=".9"/></svg>
+    <span>PyFoni</span>
+  </a>
+  <nav class="ust-nav" aria-label="Ana gezinme" id="ustNav"></nav>
+  <button type="button" class="ara-dg" id="araDg"><span class="ara-ik"></span><span class="ara-yz">Ara</span></button>
+  <button type="button" class="ikon-dg" id="temaDg" aria-label="Koyu temaya geç"></button>
+</header>
+<div class="duzen">
+  <div class="ortu" id="ortu" hidden></div>
+  <aside class="menu" id="menu" aria-label="Bölümler"></aside>
+  <main id="icerik" tabindex="-1"></main>
+</div>
+<footer class="alt"><p>© Mahmut Furkan KARAKAYA</p></footer>
+<div class="arama" id="arama" role="dialog" aria-modal="true" aria-label="Arama" hidden>
+  <div class="arama-ic">
+    <div class="arama-ust"><input type="search" id="araGiris" placeholder="Konu, terim ya da kod ara" autocomplete="off" spellcheck="false" aria-label="Arama metni"><button type="button" class="dg" id="araKapat">Kapat</button></div>
+    <div id="araSonuc" class="arama-sonuc" aria-live="polite"></div>
+  </div>
+</div>
+<div class="bildirim" id="bildirim" role="status" aria-live="polite"></div>
+<noscript><p style="padding:2rem">PyFoni'nin çalışması için tarayıcında JavaScript açık olmalı.</p></noscript>
+<script src="data/chapters.js"></script>
+<script src="data/bolum-01.js"></script>
+<script src="data/bolum-02.js"></script>
+<script src="data/bolum-03.js"></script>
+<script src="data/bolum-04.js"></script>
+<script src="data/bolum-05.js"></script>
+<script src="data/bolum-06.js"></script>
+<script src="data/bolum-07.js"></script>
+<script src="data/bolum-08.js"></script>
+<script src="data/bolum-09.js"></script>
+<script src="data/bolum-10.js"></script>
+<script src="data/bolum-11.js"></script>
+<script src="data/bolum-12.js"></script>
+<script src="data/bolum-13.js"></script>
+<script src="data/bolum-14.js"></script>
+<script src="data/bolum-15.js"></script>
+<script src="data/bolum-16.js"></script>
+<script src="data/bolum-17.js"></script>
+<script src="data/bolum-18.js"></script>
+<script src="data/bolum-19.js"></script>
+<script src="data/ek-a.js"></script>
+<script src="data/ek-b.js"></script>
+<script src="data/ek-c.js"></script>
+<script src="simulasyonlar.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
