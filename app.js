@@ -283,7 +283,7 @@
     g.appendChild(h('section', { 'class': 'yazi ozet-kart', id: 'ozet', html: '<h2>Özet kartı</h2>' + b.ozet }));
     var q = h('section', { 'class': 'yazi', id: 'quiz', html: '<h2>Kendini yokla</h2>' }); quizKur(b, q); g.appendChild(q);
     g.appendChild(h('section', { 'class': 'yazi', id: 'terimler', html: '<h2>' + (b.sozlukNo ? '<span class="s-no">' + b.sozlukNo + '</span> ' : '') + 'Sözlük</h2>' + terimler(b.sozluk) }));
-    var a = h('section', { 'class': 'yazi', id: 'alistirmalar', html: '<h2>' + (b.alisNo ? '<span class="s-no">' + b.alisNo + '</span> ' : '') + 'Alıştırmalar</h2><p class="soluk">' + (ek && no !== 'B' ? 'Bu alıştırmalar PyFoni için yazıldı.' : 'Kitaptan seçildi ve Python 3\'e uyarlandı; numaralar kitaptakilerle aynı.') + ' Önce kendin dene, sonra ipucuna, en son çözüme bak.</p>' }); alisKur(b, a); g.appendChild(a);
+    var a = h('section', { 'class': 'yazi', id: 'alistirmalar', html: '<h2>' + (b.alisNo ? '<span class="s-no">' + b.alisNo + '</span> ' : '') + 'Alıştırmalar</h2><p class="soluk">' + (ek && no !== 'B' ? 'Bu alıştırmalar PyFoni için yazıldı.' : 'Kolaydan zora sıralandı.') + ' Önce kendin dene, sonra ipucuna, en son çözüme bak.</p>' }); alisKur(b, a); g.appendChild(a);
     var bit = h('button', { type: 'button', 'class': 'dg ana buyuk', onclick: function () { if (D.okunan[b.id]) delete D.okunan[b.id]; else { D.okunan[b.id] = 1; bildir('Bölüm okundu olarak işaretlendi'); } kaydet(); bg(); menuDurum(); } });
     function bg() { bit.innerHTML = D.okunan[b.id] ? ik('tik') + '<span>Okundu (geri al)</span>' : '<span>Bölümü okudum</span>'; bit.classList.toggle('ana', !D.okunan[b.id]); } bg();
     g.appendChild(h('div', { 'class': 'b-son' }, [bit, h('a', { 'class': 'dg buyuk', href: '#/kartlar/' + b.id, text: 'Bu bölümün kartları' })]));
@@ -305,7 +305,7 @@
     temizle('dar-sayfa', 'Sözlük'); var hep = [];
     P.bolumler.forEach(function (b) { b.sozluk.forEach(function (x) { hep.push([duzYazi(x[0]), x[1], x[2], b, x[0]]); }); });
     hep.sort(function (a, b) { return a[0].localeCompare(b[0], 'tr'); });
-    ana.innerHTML = '<h1>Sözlük</h1><p class="sayfa-giris">Kitaptaki bütün terimler, Türkçe ve İngilizce adlarıyla.</p><input type="search" id="sozAra" placeholder="Terim ara: liste, scope, demet…" aria-label="Terim ara"><div id="sozListe"></div>';
+    ana.innerHTML = '<h1>Sözlük</h1><p class="sayfa-giris">Sitedeki bütün terimler, Türkçe ve İngilizce adlarıyla.</p><input type="search" id="sozAra" placeholder="Terim ara: liste, scope, demet…" aria-label="Terim ara"><div id="sozListe"></div>';
     function ciz(q) { q = katla(q.trim()); var r = hep.filter(function (x) { return !q || katla(x[0] + ' ' + x[1]).indexOf(q) >= 0; }); $('#sozListe').innerHTML = r.length ? '<dl class="terimler">' + r.map(function (x) { return '<div><dt>' + x[4] + ' <small lang="en">' + esc(x[1]) + '</small></dt><dd>' + x[2] + ' <a href="#/bolum/' + x[3].id + '/terimler">' + bNo(x[3]) + '</a></dd></div>'; }).join('') + '</dl>' : '<p class="bos-not">Bu adla bir terim yok. İngilizcesini ya da daha kısa bir parçasını dene.</p>'; }
     ciz(''); $('#sozAra').addEventListener('input', function () { ciz(this.value); });
   }
