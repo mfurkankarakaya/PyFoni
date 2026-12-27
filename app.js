@@ -283,7 +283,7 @@
     g.appendChild(h('section', { 'class': 'yazi ozet-kart', id: 'ozet', html: '<h2>Özet kartı</h2>' + b.ozet }));
     var q = h('section', { 'class': 'yazi', id: 'quiz', html: '<h2>Kendini yokla</h2>' }); quizKur(b, q); g.appendChild(q);
     g.appendChild(h('section', { 'class': 'yazi', id: 'terimler', html: '<h2>' + (b.sozlukNo ? '<span class="s-no">' + b.sozlukNo + '</span> ' : '') + 'Sözlük</h2>' + terimler(b.sozluk) }));
-    var a = h('section', { 'class': 'yazi', id: 'alistirmalar', html: '<h2>' + (b.alisNo ? '<span class="s-no">' + b.alisNo + '</span> ' : '') + 'Alıştırmalar</h2><p class="soluk">' + (ek && no !== 'B' ? 'Bu alıştırmalar PyFoni için yazıldı.' : 'Kolaydan zora sıralandı.') + ' Önce kendin dene, sonra ipucuna, en son çözüme bak.</p>' }); alisKur(b, a); g.appendChild(a);
+    var a = h('section', { 'class': 'yazi', id: 'alistirmalar', html: '<h2>' + (b.alisNo ? '<span class="s-no">' + b.alisNo + '</span> ' : '') + 'Alıştırmalar</h2><p class="soluk">' + (ek && no !== 'B' ? 'Bu alıştırmalar PyFoni için yazıldı.' : 'Genellikle kolaydan zora sıralandı.') + ' Önce kendin dene, sonra ipucuna, en son çözüme bak.</p>' }); alisKur(b, a); g.appendChild(a);
     var bit = h('button', { type: 'button', 'class': 'dg ana buyuk', onclick: function () { if (D.okunan[b.id]) delete D.okunan[b.id]; else { D.okunan[b.id] = 1; bildir('Bölüm okundu olarak işaretlendi'); } kaydet(); bg(); menuDurum(); } });
     function bg() { bit.innerHTML = D.okunan[b.id] ? ik('tik') + '<span>Okundu (geri al)</span>' : '<span>Bölümü okudum</span>'; bit.classList.toggle('ana', !D.okunan[b.id]); } bg();
     g.appendChild(h('div', { 'class': 'b-son' }, [bit, h('a', { 'class': 'dg buyuk', href: '#/kartlar/' + b.id, text: 'Bu bölümün kartları' })]));
